@@ -84,7 +84,6 @@ npm run dev
 npm start
 ```
 
----
 
 ## 🌐 API Endpoints
 
